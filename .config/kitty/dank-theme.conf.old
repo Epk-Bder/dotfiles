@@ -1,0 +1,25 @@
+cursor #88d1ec
+cursor_text_color #003543
+
+foreground            #dee3e6
+background            #0f1416
+selection_foreground  #1e333b
+selection_background  #b3cad4
+url_color             #88d1ec
+
+color0   #0f1416
+color1   #ff72a0
+color2   #76ec82
+color3   #fff672
+color4   #6ec1e0
+color5   #004e61
+color6   #88d1ec
+color7   #e8f4f7
+color8   #3c4345
+color9   #ff9fbe
+color10  #a5ffaf
+color11  #fff9a5
+color12  #a3e6ff
+color13  #b3eaff
+color14  #cef1ff
+color15  #f8fdff

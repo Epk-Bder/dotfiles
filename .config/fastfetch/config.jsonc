@@ -1,0 +1,27 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "modules": [
+    "title",
+    "break",
+    "os",
+    "host",
+    "kernel",
+    "uptime",
+    "break",
+    "terminal",
+    "shell",
+    "de",
+    "break", 
+    "cpu",
+    //"gpu",
+    "memory",
+    "break",
+    "break",
+    "colors",
+    "break"
+  ],
+  "logo": {
+      //"type": "small"
+      "source": "/home/brian/.config/fastfetch/logo.txt"
+  }
+}
