@@ -1,6 +1,6 @@
 # How to use my amazing dotfiles
 
-First install gnu stow
+First install GNU stow
 
 Then
 ``` bash
@@ -9,4 +9,4 @@ cd ~/dotfiles
 stow .
 ```
 
-now you too can use my terrible configuration.
+now you, too, can use my terrible configuration.
